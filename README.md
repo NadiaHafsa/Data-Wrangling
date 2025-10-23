@@ -83,7 +83,7 @@ Copy code
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<yourusername>/Sample_Superstore_Sales_Assignment.git
+   git clone https://github.com/NadiaHafsa/Sample_Superstore_Sales_Assignment.git
 Navigate to the project directory:
 
 bash
