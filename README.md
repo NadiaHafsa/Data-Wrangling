@@ -18,7 +18,7 @@ Through exploratory data analysis (EDA), we aim to identify factors that influen
 - **Pandas** – Data cleaning and analysis  
 - **NumPy** – Numerical computation  
 - **Matplotlib & Seaborn** – Data visualization  
-- **Jupyter Notebook** – Interactive environment  
+- **Colab Notebook** – Interactive environment  
 
 ---
 
